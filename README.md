@@ -2,11 +2,7 @@
 
 <!-- Hero Banner & Header Logo -->
 <a href="https://github.com/TAIJULAMAN/hostinflu-website">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./public/logo-white.png" />
-    <source media="(prefers-color-scheme: light)" srcset="./public/logo.png" />
-    <img src="./public/logo-white.png" alt="HostInflu Logo" width="240" />
-  </picture>
+  <img src="./public/logo.png" alt="HostInflu Logo" width="240" />
 </a>
 
 <br />
@@ -82,20 +78,19 @@
 
 <a id="interface-preview"></a>
 
-
 ## Interface Preview
 
 Explore dedicated host workspaces, verified creator portfolios, and collaborative deal pipelines built with Next.js 16, Tailwind CSS 4, Radix UI, Chart.js, and Socket.io.
 
-|                                  **Host Dashboard & Campaign Analytics**                                  |                                     **Influencer Collaboration Hub**                                      |
-| :-------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------: |
-|   <img src="./public/preview/host-dashboard.jpg" alt="Host Analytics & Stays Dashboard" width="480" />    | <img src="./public/preview/influencer-hub.jpg" alt="Influencer Collaboration & Deals Hub" width="480" />  |
-|                    _Executive metrics, stays management & campaign exposure tracking_                     |                _Verified creator portfolio, active stay milestones & star rewards wallet_                 |
+|                               **Host Dashboard & Campaign Analytics**                                |                                     **Influencer Collaboration Hub**                                     |
+| :--------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------: |
+| <img src="./public/preview/host-dashboard.jpg" alt="Host Analytics & Stays Dashboard" width="480" /> | <img src="./public/preview/influencer-hub.jpg" alt="Influencer Collaboration & Deals Hub" width="480" /> |
+|                  _Executive metrics, stays management & campaign exposure tracking_                  |                _Verified creator portfolio, active stay milestones & star rewards wallet_                |
 
-|                                     **Luxury Stay & Property Discovery**                                      |                                   **Real-Time Deal Management & Chat**                                    |
-|   :-------------------------------------------------------------------------------------------------------:   | :-------------------------------------------------------------------------------------------------------: |
-| <img src="./public/preview/property-discovery.jpg" alt="Luxury Property Discovery Marketplace" width="480" /> |     <img src="./public/preview/deal-chat.jpg" alt="Real-Time Deal Negotiation & Chat" width="480" />      |
-|                    _Curated luxury villas, amenities & direct collaboration applications_                     |                _Real-time messaging, stay itinerary coordination & star-escrow protection_                |
+|                                     **Luxury Stay & Property Discovery**                                      |                               **Real-Time Deal Management & Chat**                               |
+| :-----------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------: |
+| <img src="./public/preview/property-discovery.jpg" alt="Luxury Property Discovery Marketplace" width="480" /> | <img src="./public/preview/deal-chat.jpg" alt="Real-Time Deal Negotiation & Chat" width="480" /> |
+|                    _Curated luxury villas, amenities & direct collaboration applications_                     |           _Real-time messaging, stay itinerary coordination & star-escrow protection_            |
 
 ---
 
