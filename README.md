@@ -2,7 +2,7 @@
 
 <!-- Hero Banner & Header Logo -->
 <a href="https://github.com/TAIJULAMAN/hostinflu-website">
-  <img src="./public/logo.png" alt="HostInflu Logo" width="240" />
+  <img src="./public/logo-white.png" alt="HostInflu Logo" width="240" />
 </a>
 
 <br />
